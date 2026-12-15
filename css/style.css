@@ -155,6 +155,10 @@ button{cursor:pointer}
 address{font-style:normal}
 ::selection{background:var(--gold);color:var(--ink)}
 :focus-visible{outline:2px solid var(--tech);outline-offset:3px;border-radius:8px}
+/* Touch screens: no grey/blue tap flash, no long-press callout or text selection on buttons and tabs */
+*{-webkit-tap-highlight-color:transparent}
+button,.btn,.navbar-link,.filter-btn,.project-card,.theme-btn,.lang-switch,.social-link,.chip{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+:focus:not(:focus-visible){outline:none}
 
 .icon{width:1em;height:1em;fill:currentColor;flex:none}
 .h2,.h3,.h4{color:var(--heading)}
